@@ -1,5 +1,20 @@
-## Hi there 👋
+$${\color{#4C68BD}people \space \color{#4C68BD}\space \color{#4C68BD}\space \color{#4C68BD}say\space \color{#4C68BD}\space \color{#4C68BD}\space \color{##4C68BD}shes \space \color{#4C68BD}\space \color{#4C68BD}\space \color{#4C68BD}bad  }$$
 
+
+$${\color{#4C68BD}{pronouns.page}}$$ 
+<a href="https://en.pronouns.page/@doopter">ꫂo(〃＾▽＾〃)o</a> </p>
+
+$${\color{#4C68BD}but \color{#4C68BD}\space \color{#4C68BD}\space \color{#4C68BD}they\color{#4C68BD}\space \color{#4C68BD}\space \color{#4C68BD}dont\space \color{#4C68BD}\space \color{#4C68BD}\space \color{#4C68BD} see }$$
+
+<div align="center">
+  <img src="https://komarev.com/ghpvc/?username=dooopter&label=%20doopers&color=4c68bd&style=for-the-badge">
+</div>
+
+
+
+
+$${\color{#4C68BD}the\space \color{#4C68BD}\space \color{#4C68BD} \space \color{#4C68BD} \space \color{#4C68BD}way\space \color{#4C68BD}\space \color{#4C68BD} \space \color{#4C68BD} \space \color{#4C68BD}she \space \color{#4C68BD}\space \color{#4C68BD}\space \color{#4C68BD}is\space \color{#4C68BD}\space \color{#4C68BD}\space \color{#4C68BD}with\space \color{#4C68BD}\space \color{#4C68BD}\space \color{#4C68BD} me  }$$
+ 
 <!--
 **dooopter/dooopter** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
