@@ -1,4 +1,4 @@
-<p width="30%" align="right"> <img style="display: block;-webkit-user-select: none;margin: auto;background-color: hsl(0, 0%, 90%);" src="doopter okurr.png" width="400" height="430" style ="mix-blend-mode: multiply;"align="right"> >
+<p width="30%" align="right"> <img style="display: block;-webkit-user-select: none;margin: auto;background-color: hsl(0, 0%, 90%);" src="doopter okurr.png" width="400" height="430" style ="mix-blend-mode: multiply;"align="right">
 
 
 $${\color{#4C68BD}people \space \color{#4C68BD}\space \color{#4C68BD}\space \color{#4C68BD}say\space \color{#4C68BD}\space \color{#4C68BD}\space \color{##4C68BD}shes \space \color{#4C68BD}\space \color{#4C68BD}\space \color{#4C68BD}bad  }$$
